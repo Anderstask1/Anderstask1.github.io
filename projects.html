@@ -9,7 +9,7 @@
 		<title>Projects &ndash; Anders Austlid Taskén</title>
 		<meta charset="utf-8" />
 		<meta name="description" content="Projects by Anders Austlid Taskén: Vidd Medical's sovereign AI platform for clinical documentation, and Ph.D. research on AI-driven cardiac function monitoring by ultrasound.">
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="icon" type="image/png" href="images/favicon.png" />
 		<link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -56,21 +56,20 @@
 									</header>
 									<p>I am a co-founder and Chief AI Officer at Vidd Medical, where I build the speech and
 										language pipelines behind an AI platform that transcribes doctor-patient
-										conversations and turns them into structured medical notes &mdash; freeing
+										conversations and turns them into structured medical notes, freeing
 										clinicians from hours of documentation work. The stack combines speech-to-text
 										models adapted for medical Norwegian with open-weights language models. For
-										hospitals, the platform runs on dedicated hardware in Norway &mdash; on-premise
+										hospitals, the platform runs on dedicated hardware in Norway, on-premise
 										or in Norwegian sovereign cloud.</p>
-									<p>The platform has been in clinical use at Norwegian hospitals since 2025.
-										In April 2026, Vidd and Advania were
-										<a href="https://www.advania.no/om-oss/aktuelt/helse-sor-ost-velger-norsk-sky">awarded a framework agreement with Helse S&oslash;r-&Oslash;st</a>
-										for AI-based journal documentation &mdash; one of four suppliers on the
-										agreement, which several health regions call off from &mdash; with the highest
-										score on both technical solution and security among the competing vendors.
+									<p>The platform is in clinical use at Norwegian hospitals.
+										In April 2026, Vidd became one of four suppliers on the Helse S&oslash;r-&Oslash;st
+										framework agreement for AI-based clinical documentation, which several health
+										regions call off from. In the evaluation, Vidd had the highest score of the
+										four on both technical solution and security.
 										The product is a CE-marked medical device (class I under MDR), and Vidd is
 										ISO 13485-certified (DNV). I have written about the
-										choices behind the platform &mdash; data sovereignty, open models, and running
-										AI infrastructure as the product &mdash; in
+										choices behind the platform (data sovereignty, open models, and running
+										AI infrastructure as the product) in
 										<a href="https://www.digi.no/artikler/debatt-slik-bygget-vi-en-ki-plattform-for-norsk-helsevesen/568692">Digi.no</a>,
 										<a href="https://www.dn.no/innlegg/ki/ai/kunstig-intelligens/ki-er-pa-vei-inn-i-norsk-helsesektor-hvem-skal-drifte-den/2-1-1953032">Dagens N&aelig;ringsliv</a>, and
 										<a href="https://www.dagensmedisin.no/e-helse-kunstig-intelligens-personvern/vet-du-hvor-pasientsamtalen-havner/737097">Dagens Medisin</a>.</p>
@@ -93,12 +92,12 @@
 										<source src="images/autoMAPSE_2D.mp4" type="video/mp4">
 										Your browser does not support HTML video.
 									</video>
-									<img src="images/autoMAPSE_2D.png" alt="Trulli" width="100%">
+									<img src="images/autoMAPSE_2D.png" alt="Example of automatic mitral annulus detection and tracking in a 2D TEE sequence" width="100%">
 
 									<br /><br /><br /><br />
 									<header>
 										<h4 style="text-transform: inherit;">AutoMAPSE 3D</h4>
-										<p>Fully auomatic estimation of global LV function by 3D TEE for critically ill patients</p>
+										<p>Fully automatic estimation of global LV function by 3D TEE for critically ill patients</p>
 									</header>
 									<blockquote cite="https://doi.org/10.1016/j.artmed.2023.102646">
 										Perioperative monitoring of cardiac function is beneficial for early detection of cardiovascular complications. The standard of care for cardiac monitoring performed by trained cardiologists and anesthesiologists involves a manual and qualitative evaluation of ultrasound imaging, which is a time-demanding and resource-intensive process with intraobserver- and interobserver variability. In practice, such measures can only be performed a limited number of times during the intervention. To overcome these difficulties, this study presents a robust method for automatic and quantitative monitoring of cardiac function based on 3D transesophageal echocardiography (TEE) B-mode ultrasound recordings of the left ventricle (LV). Such an assessment obtains consistent measurements and can produce a near real-time evaluation of ultrasound imagery. Hence, the presented method is time-saving and results in increased accessibility. The mitral annular plane systolic excursion (MAPSE), characterizing global LV function, is estimated by landmark detection and cardiac view classification of two-dimensional images extracted along the long-axis of the ultrasound volume. MAPSE estimation directly from 3D TEE recordings is beneficial since it removes the need for manual acquisition of cardiac views, hence decreasing the need for interference by physicians. Two convolutional neural networks (CNNs) were trained and tested on acquired ultrasound data of 107 patients, and MAPSE estimates were compared to clinically obtained references in a blinded study including 31 patients. The proposed method for automatic MAPSE estimation had low bias and low variability in comparison to clinical reference measures. The method accomplished a mean difference for MAPSE estimates of (-0.16 <span>&#177;</span> 1.06) mm. Thus, the results did not show significant systematic errors. The obtained bias and variance of the method were comparable to inter-observer variability of clinically obtained MAPSE measures on 2D TTE echocardiography. The novel pipeline proposed in this study has the potential to enhance cardiac monitoring in perioperative- and intensive care settings.
@@ -106,9 +105,9 @@
 									<p><cite>Tasken et al.,  <i>Automated estimation of mitral annular plane systolic excursion by artificial intelligence from 3D ultrasound recordings</i>, Artificial Intelligence in Medicine, Volume 144, October 2023</cite></p>
 									<br /><br />
 
-									The autoMAPSE 3D pipeline consist of 4 steps. 
+									The autoMAPSE 3D pipeline consists of 4 steps.
 									<br /><br />
-									<img src="images/fig5_single_column.jpg" alt="Trulli" width="100%">
+									<img src="images/fig5_single_column.jpg" alt="autoMAPSE 3D pipeline: alignment, view classification, mitral annulus segmentation and MAPSE estimation" width="100%">
 									<br /><br />
 									<ol>
 										<li>The first step is to align the left ventricle along the long axis. The long axis is the axis of the left ventricle from the apex to the center of the basal plane. We align the volume in order to minimize foreshortening, reduce geometric distortion and avoid out of plane movement.
@@ -140,7 +139,7 @@
 										<br /><br />
 										<li>The fourth and last step involves the final estimation of the MAPSE measure. We compute the excursion of the mitral ring along the long axis through the cardiac cycle. A set of filtering operations are performed to increase the stability and robustness of the method.​</li>
 										<br /><br />
-										<img src="images/fig8_single_column.jpg" alt="Trulli" width="100%">
+										<img src="images/fig8_single_column.jpg" alt="MAPSE estimation from mitral annulus excursion along the long axis through the cardiac cycle" width="100%">
 
 									  </ol>
 
@@ -152,7 +151,7 @@
 									<blockquote>
 										Segmental longitudinal strain (SLS) of the left ventricle is an important prognostic indicator in critically ill patients undergoing cardiac surgery and intensive care for the detection of myocardial infarctions. Unfortunately, manual strain measurements are too resource-intensive for the monitoring of critically ill patients. In the present study, we proposed a method for automatic estimation of regional LV function by predicting segmental SLS in critically ill patients by transesophageal echocardiography (TEE). We proposed a RAFT-based neural network for optical flow estimation named EchoFlow, to estimate myocardial motion in TEE. We adopted the SIMUS simulation pipeline to generate synthetic TEE data with ground-truth references of the myocardial motion through the cardiac cycle to train EchoFlow. We trained our EchoFlow network on a subset of the synthetic data and tested EchoFlow on the remaining synthetic data. We evaluated the EchoFlow performance by providing a myocardial mesh for the first frame, warping the mesh based on the estimated dense displacement field and comparing the mesh position with ground truth references for all frames of the recording. We integrated the network into a pipeline for SLS computation. We generated realistic synthetic TEE B-mode ultrasound images of 80 patients. EchoFlow achieved an end-point-error between estimated and reference flow fields of 0.03 mm, and a mean distance of 2.3 mm between the estimated and reference myocardial meshes. Our autoStrain pipeline automatically estimated SLS on the test data. Evaluating against ground truth measures, we achieved a mean distance (95% limits of agreement) of -2.2 (-11.0 to 6.5)%. Our EchoFlow network showed promising results for precise motion estimation in TEE. Our autoStrain pipeline demonstrated EchoFlow's ability to estimate the SLS of the left ventricle in TEE.
 									</blockquote>
-									<p><cite>Tasken et al.,  <i>Automatic Estimation of Segmental Longitudinal Strain by Artificial Intelligence in Transesophageal Echocardiography</i>, The Seventh Annual MMIV Conference, Desember 2023</cite></p>
+									<p><cite>Tasken et al.,  <i>Automatic Estimation of Segmental Longitudinal Strain by Artificial Intelligence in Transesophageal Echocardiography</i>, The Seventh Annual MMIV Conference, December 2023</cite></p>
 									
 									
 									<video width="100%" controls loop muted>
